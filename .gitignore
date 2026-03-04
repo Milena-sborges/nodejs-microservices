@@ -1,0 +1,9 @@
+# Ignorar dependências (são muito pesadas)
+node_modules/
+
+# Ignorar configurações sensíveis (senhas do banco)
+.env
+
+# Arquivos de log e sistema
+npm-debug.log
+.DS_Store
